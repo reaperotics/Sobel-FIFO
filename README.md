@@ -21,7 +21,7 @@ The architecture includes:
 ## 2. Repository Structure
 
 ```text
-SOBEL-FIFO/
+Sobel-FIFO/
 ├── README.md
 ├── README.txt
 ├── rtl/
@@ -56,7 +56,7 @@ It contains the following modules:
 
 | Module | Description |
 |---|---|
-| `sobel3x3` | Streaming Sobel edge-detection processing |
+| `Sobel3x3` | Streaming Sobel edge-detection processing |
 | `axis_fifo` | FIFO buffering |
 | `axis_slave` | Output-side interface and buffering control |
 | `top` | Top-level integration |
@@ -143,7 +143,7 @@ These files are retained as development records and should not be confused with 
 
 The RTL source code, testbench, synthesis scripts, simulation logs, and figure-generation scripts supporting this study are available in this repository:
 
-https://github.com/reaperotics/SOBEL-FIFO
+https://github.com/reaperotics/Sobel-FIFO
 
 ## 10. Tools
 
@@ -156,4 +156,4 @@ https://github.com/reaperotics/SOBEL-FIFO
 
 ---
 
-**Repository:** [SOBEL-FIFO](https://github.com/reaperotics/SOBEL-FIFO)
+**Repository:** [Sobel-FIFO](https://github.com/reaperotics/Sobel-FIFO)
