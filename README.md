@@ -143,7 +143,7 @@ These files are retained as development records and should not be confused with 
 
 The RTL source code, testbench, synthesis scripts, simulation logs, and figure-generation scripts supporting this study are available in this repository:
 
-https://github.com/lonelyhemu/SOBEL-FIFO
+https://github.com/reaperotics/SOBEL-FIFO
 
 ## 10. Tools
 
@@ -156,4 +156,4 @@ https://github.com/lonelyhemu/SOBEL-FIFO
 
 ---
 
-**Repository:** [SOBEL-FIFO](https://github.com/lonelyhemu/SOBEL-FIFO)
+**Repository:** [SOBEL-FIFO](https://github.com/reaperotics/SOBEL-FIFO)
